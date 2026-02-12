@@ -1,0 +1,49 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* THEME VARIABLES */
+:root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #111827;
+  --input-bg: #f6f7fb;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --accent: #6366f1;
+  --accent-hover: #4f46e5;
+  --error: #ef4444;
+  --success: #10b981;
+}
+
+.dark {
+  --bg: #0f172a;
+  --card: #111827;
+  --input-bg: #1f2937; 
+  --text: #f3f4f6;
+  --muted: #9ca3af;
+  --border: #1f2937;
+  --accent: #818cf8;
+  --accent-hover: #6366f1;
+}
+
+/* BASE */
+body {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+/* LINKS */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

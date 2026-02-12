@@ -1,0 +1,292 @@
+/* ================= PAGE LAYOUT ================= */
+.page-center {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ================= CARD ================= */
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--card);
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: background 0.25s ease;
+}
+
+/* ================= TITLE ================= */
+.auth-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* ================= FORM ================= */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ================= INPUT ================= */
+.auth-input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font-size: 15px;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* ================= BUTTON ================= */
+.auth-btn {
+  margin-top: 8px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.auth-btn:hover {
+  background: var(--accent-hover);
+}
+
+.danger-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ================= TEXT ================= */
+.auth-footer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ================= STATUS ================= */
+.error {
+  color: var(--error);
+  font-size: 14px;
+}
+
+.success {
+  color: var(--success);
+  font-size: 14px;
+}
+
+/* ================= HEADER ================= */
+.app-header {
+  height: 70px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  background: var(--card);
+}
+
+.app-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.theme-toggle {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+/* ================= NOTES PAGE ================= */
+.notes-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.notes-toolbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.note-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.note-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.note-content {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.note-actions {
+  margin-top: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ================= SEARCH INPUT ================= */
+.search-input {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  width: 260px;
+  background: var(--card); /* match the page card color */
+  color: var(--text);
+}
+
+/* ================= EDITOR PAGE ================= */
+.editor-vertical {
+  max-width: 800px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 0 20px;
+}
+
+.editor-label {
+  font-weight: 600;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.editor-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.editor-textarea {
+  width: 100%;
+  min-height: 240px;
+  padding: 14px;
+  border-radius: 14px;
+  resize: vertical;
+}
+/* ================= EDITOR INPUTS ================= */
+.editor-input,
+.editor-textarea {
+  background: var(--card); /* same as card */
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.tag-create-row {
+  display: flex;
+  gap: 10px;
+}
+
+.tag-section {
+  background: var(--card);  
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.tag-section-title {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 10px;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-add-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.tag-add-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px;
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.tag-add-btn {
+  border: none;
+  background: var(--accent, #3b82f6);
+  color: white;
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.editor-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+/* ================= TAG CHIPS ================= */
+.tag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--card); /* same background as inputs/cards */
+  color: var(--text);
+  font-size: 13px;
+  border: 1px solid var(--border);
+}
+
+.tag-remove {
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}

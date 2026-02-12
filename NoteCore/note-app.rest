@@ -1,0 +1,103 @@
+@baseUrl = http://localhost:5002
+@token = Bearer your_jwt_token_here
+
+### Health Check
+GET {{baseUrl}}/
+
+### Register User
+POST {{baseUrl}}/auth/register
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "password": "123456"
+}
+### Login User
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "password": "123456"
+}
+### Get All Notes
+GET {{baseUrl}}/notes
+Authorization: {{token}}
+
+
+### Create Note
+POST {{baseUrl}}/notes
+Authorization: {{token}}
+Content-Type: application/json
+
+{
+  "title": "My First Note",
+  "content": "Hello world"
+}
+
+### Search Notes
+GET {{baseUrl}}/notes/search?query=Hello
+Authorization: {{token}}
+
+
+### Get Note By ID
+GET {{baseUrl}}/notes/1
+Authorization: {{token}}
+
+
+### Update Note
+PUT {{baseUrl}}/notes/9
+Authorization: {{token}}
+Content-Type: application/json
+
+{
+  "title": "Updated Title",
+  "content": "Updated content"
+}
+
+### Delete Note
+DELETE {{baseUrl}}/notes/1
+Authorization: {{token}}
+
+### Create Tag
+POST {{baseUrl}}/tags
+Authorization: {{token}}
+Content-Type: application/json
+
+{
+  "name": "work"
+}
+
+### Get All Tags
+GET {{baseUrl}}/tags
+Authorization: {{token}}
+
+### Update Tag
+PUT {{baseUrl}}/tags/1
+Authorization: {{token}}
+Content-Type: application/json
+
+{
+  "name": "updated-work"
+}
+
+### Delete Tag
+DELETE {{baseUrl}}/tags/1
+Authorization: {{token}}
+
+### Add Tag To Note     NOTE ↔ TAG RELATION ENDPOINTS
+POST {{baseUrl}}/notes/1/tags
+Authorization: {{token}}
+Content-Type: application/json
+
+{
+  "tagId": 1
+}
+
+### Get Tags For Note
+GET {{baseUrl}}/notes/1/tags
+Authorization: {{token}}
+
+### Remove Tag From Note
+DELETE {{baseUrl}}/notes/1/tags/1
+Authorization: {{token}}
